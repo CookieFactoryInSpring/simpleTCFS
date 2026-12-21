@@ -1,0 +1,7 @@
+echo "SCENARIO: passing the order"
+echo "cart content ->"
+show-cart kadoc
+validate-cart kadoc
+show-cart kadoc
+orders
+

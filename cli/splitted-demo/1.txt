@@ -1,0 +1,11 @@
+echo "SCENARIO: playing with the cart"
+echo "cart content ->"
+show-cart kadoc
+add-to-cart kadoc CHOCOLALALA 12
+add-to-cart kadoc SOO_CHOCOLATE 3
+show-cart kadoc
+remove-from-cart kadoc SOO_CHOCOLATE 1
+echo "ERROR 403: removing too much cookies in a cart"
+remove-from-cart kadoc SOO_CHOCOLATE 10
+show-cart kadoc
+orders

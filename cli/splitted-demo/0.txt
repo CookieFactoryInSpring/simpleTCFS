@@ -1,0 +1,6 @@
+echo "start of demo"
+echo "SCENARIO: simple registrations"
+recipes
+register kadoc 5251896983
+register tatie 1234567890
+customers

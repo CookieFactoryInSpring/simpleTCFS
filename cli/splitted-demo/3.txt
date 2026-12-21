@@ -1,0 +1,6 @@
+echo "SCENARIO: payment rejected by bank"
+customers
+add-to-cart tatie CHOCOLALALA 1
+show-cart tatie
+validate-cart tatie
+orders

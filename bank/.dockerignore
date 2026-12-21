@@ -1,0 +1,15 @@
+# Dependency, build, and test output is created inside the Docker build stages.
+node_modules
+dist
+coverage
+*.tsbuildinfo
+
+# Local tooling and operating-system files do not belong in the image.
+.git
+.idea
+.DS_Store
+*.log
+
+# Never include local configuration or secrets in the build context.
+.env
+.env.*

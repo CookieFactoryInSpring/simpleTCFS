@@ -1,0 +1,7 @@
+# Files that are not required to compile the backend in its Docker build context.
+.git
+.gitignore
+.DS_Store
+target/
+logs/
+*.iml
